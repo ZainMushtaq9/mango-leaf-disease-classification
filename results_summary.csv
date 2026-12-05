@@ -1,0 +1,2 @@
+model,train_acc,cv_mean,cv_std,test_acc,test_f1_macro
+"LogisticRegression (multinomial, balanced)",0.7761,0.7566,0.0094,0.7654,0.7413
