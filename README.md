@@ -84,3 +84,9 @@ Top 15 features by permutation importance — colour variation (a_std, r_std, v_
 2. Python 3 with pandas, NumPy, matplotlib, scipy, scikit-learn and Pillow.
 3. The notebook reads the images from `data/original_dataset` (its own folder), with a fallback that searches the standard input mount for the same folder. Feature extraction takes about 0.25 seconds per image; the full run takes about 20 minutes on CPU.
 4. Run all cells top to bottom. The quality-gate cell prints the test accuracy, CV scores and the verdict; the last cell prints the 3-sample prediction demo.
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **Project page:** [Mango Leaf Disease Classification](https://zainmushtaq9.github.io/projects/mango-leaf-disease-classification.html) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
